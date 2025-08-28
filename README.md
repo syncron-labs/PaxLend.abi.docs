@@ -1,3 +1,6 @@
+## This document outlines the Application Binary Interface (ABI) for the Paxeer Lending Protocol. 
+
+
 [![Paxeer Network](https://img.shields.io/badge/Network-Paxeer-35b7ff?style=for-the-badge)](https://paxeer.network/)
 [![PaxLend Protocol](https://img.shields.io/badge/Protocol-PaxLend-74f05a?style=for-the-badge)](https://paxeer.network/paxlend)
 ![Powered by Arbitrum](https://img.shields.io/badge/Powered%20by-Arbitrum-28A0F0?style=for-the-badge&logo=arbitrum&logoColor=white)
@@ -6,9 +9,7 @@
 ![Status: In Development](https://img.shields.io/badge/Status-In%20Development-35b7ff?style=for-the-badge)
 ![Status: Mainnet Live](https://img.shields.io/badge/Status-Mainnet%20Live-74f05a?style=for-the-badge)
 
-## Introduction
-
-This document outlines the Application Binary Interface (ABI) for the Paxeer Lending Protocol. The system consists of four main contracts:
+### The system consists of four main contracts:
 
 * **`PriceOracle.sol`**: A simple, owner-controlled oracle to set asset prices. The backend will likely read from this but not write to it.
 * **`PaxLendRulebook.sol`**: The "brain" of the protocol. The backend engine will primarily write to this contract to set rates, collateral factors, and user borrow allowances.
